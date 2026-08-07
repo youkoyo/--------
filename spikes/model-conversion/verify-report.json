@@ -1,0 +1,78 @@
+{
+  "manga": {
+    "model": "manga-ocr (mayocream/manga-ocr-onnx, 贪心解码)",
+    "files": [
+      "encoder_model.onnx",
+      "decoder_model.onnx",
+      "vocab.txt"
+    ],
+    "load_ms": 567.1108,
+    "entries": [
+      {
+        "fixture": "../fixtures\\ja-bubble1.png",
+        "truth": "先輩！早く来てください！敵がもうすぐそこまで来ています",
+        "text": "先輩!早く来てください!敵がもうすぐそこまで来ています",
+        "exact": false,
+        "char_acc": 0.9259259259259259,
+        "steps": 29,
+        "infer_ms": 224.0402
+      }
+    ]
+  },
+  "korean": {
+    "model": "korean PP-OCRv5 mobile rec (monkt/paddleocr-onnx)",
+    "files": [
+      "rec.onnx",
+      "dict.txt"
+    ],
+    "load_ms": 96.358,
+    "entries": [
+      {
+        "fixture": "../fixtures\\ko-line-1.png",
+        "truth": "지금 당장 떠나야 해요.",
+        "text": "지금당장떠나야해요.",
+        "exact": true,
+        "char_acc": 1.0,
+        "steps": 77,
+        "infer_ms": 15.3901
+      },
+      {
+        "fixture": "../fixtures\\ko-line-2.png",
+        "truth": "여기에 더 오래 머물면",
+        "text": "여기에더오래머물면",
+        "exact": true,
+        "char_acc": 1.0,
+        "steps": 77,
+        "infer_ms": 13.1477
+      },
+      {
+        "fixture": "../fixtures\\ko-line-3.png",
+        "truth": "우리 모두 위험해져요.",
+        "text": "우리모두위험해져요.",
+        "exact": true,
+        "char_acc": 1.0,
+        "steps": 77,
+        "infer_ms": 13.0915
+      },
+      {
+        "fixture": "../fixtures\\ko-line-4.png",
+        "truth": "제 말을 믿어주세요.",
+        "text": "제말을믿어주세요.",
+        "exact": true,
+        "char_acc": 1.0,
+        "steps": 77,
+        "infer_ms": 12.8256
+      }
+    ]
+  },
+  "lama": {
+    "model": "LaMa big-lama fp32 (Carve/LaMa-ONNX)",
+    "file": "lama_fp32.onnx",
+    "load_ms": 4876.2082,
+    "infer_ms": 1434.4398,
+    "mae_inpaint_vs_clean": 11.643538516918646,
+    "mae_input_vs_clean": 48.8278437724982,
+    "output_png": "../fixtures\\lama_output.png"
+  },
+  "errors": []
+}

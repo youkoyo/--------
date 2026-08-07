@@ -1,2 +1,10 @@
 .superpowers/
-
+.tooling/
+.venv/
+node_modules/
+target/
+dist/
+build/
+spikes/models/
+*.pyc
+__pycache__/

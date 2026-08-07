@@ -1,0 +1,52 @@
+{
+  "page": "../fixtures/pages/ko-horizontal.png",
+  "model": "../models/detector.onnx",
+  "load_ms": 1090.9663,
+  "infer_ms": 294.481,
+  "detections": [
+    {
+      "id": "d-0",
+      "kind": "bubble",
+      "confidence": 0.9809924,
+      "rect": [
+        590.1464,
+        91.061966,
+        1431.5955,
+        627.48615
+      ]
+    },
+    {
+      "id": "d-1",
+      "kind": "text_bubble",
+      "confidence": 0.9645792,
+      "rect": [
+        704.8336,
+        184.59074,
+        1182.4213,
+        457.3299
+      ]
+    },
+    {
+      "id": "d-2",
+      "kind": "bubble",
+      "confidence": 0.9557065,
+      "rect": [
+        175.12521,
+        1251.2063,
+        884.6965,
+        1722.6777
+      ]
+    },
+    {
+      "id": "d-3",
+      "kind": "text_bubble",
+      "confidence": 0.9552999,
+      "rect": [
+        300.8802,
+        1348.8538,
+        577.60376,
+        1611.88
+      ]
+    }
+  ]
+}

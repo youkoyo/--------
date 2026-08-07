@@ -1,0 +1,6 @@
+# Route A spike dependencies.
+# Stub adapter needs nothing beyond the stdlib.
+# Real adapters (install only what the spike run needs):
+#   rapidocr_onnxruntime  — EN/KO/ZH OCR, ONNX-based, ~100MB with models
+#   manga-ocr torch       — JA vertical OCR, heavy (~2.5GB with torch)
+pyinstaller>=6.0

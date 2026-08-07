@@ -1,0 +1,52 @@
+{
+  "page": "../fixtures/pages/ja-vertical.png",
+  "model": "../models/detector.onnx",
+  "load_ms": 849.4204,
+  "infer_ms": 266.46500000000003,
+  "detections": [
+    {
+      "id": "d-0",
+      "kind": "text_bubble",
+      "confidence": 0.95174515,
+      "rect": [
+        1086.7804,
+        146.35106,
+        1430.7504,
+        692.0681
+      ]
+    },
+    {
+      "id": "d-1",
+      "kind": "text_bubble",
+      "confidence": 0.9124652,
+      "rect": [
+        229.02022,
+        945.83386,
+        567.7106,
+        1535.9135
+      ]
+    },
+    {
+      "id": "d-2",
+      "kind": "bubble",
+      "confidence": 0.90714926,
+      "rect": [
+        1017.06305,
+        90.962685,
+        1508.0399,
+        789.549
+      ]
+    },
+    {
+      "id": "d-3",
+      "kind": "bubble",
+      "confidence": 0.90328944,
+      "rect": [
+        131.31056,
+        878.72296,
+        633.4722,
+        1639.6266
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "page": "../fixtures/pages/en-horizontal.png",
+  "model": "../models/detector.onnx",
+  "load_ms": 877.2781,
+  "infer_ms": 281.1441,
+  "detections": [
+    {
+      "id": "d-0",
+      "kind": "bubble",
+      "confidence": 0.9823967,
+      "rect": [
+        141.95335,
+        133.24521,
+        908.4345,
+        565.2519
+      ]
+    },
+    {
+      "id": "d-1",
+      "kind": "bubble",
+      "confidence": 0.9817081,
+      "rect": [
+        751.8161,
+        1290.8906,
+        1459.327,
+        1787.093
+      ]
+    },
+    {
+      "id": "d-2",
+      "kind": "text_bubble",
+      "confidence": 0.9569683,
+      "rect": [
+        237.13908,
+        218.10905,
+        779.4014,
+        450.24194
+      ]
+    },
+    {
+      "id": "d-3",
+      "kind": "text_bubble",
+      "confidence": 0.94878584,
+      "rect": [
+        857.2483,
+        1390.3081,
+        1283.6558,
+        1624.3528
+      ]
+    }
+  ]
+}
